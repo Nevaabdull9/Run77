@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Season standings</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2BE38A}a:hover{color:#7FF0B9}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #0A0F0D; font-family: Inter, system-ui, sans-serif; color: #EEF5F1">
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 24px 20px 0">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 26px; font-weight: 700">Standings</h1>
+<span style="font-size: 13px; color: #93A39B">Season 1 · 18 days left · points reset at season end</span>
+</div>
+
+<div role="group" aria-label="Leaderboard scope" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 18px; background: #111916; border: 1px solid #1C2622">
+<button type="button" onClick="{{ pickCourt }}" aria-pressed="{{ onCourt }}" style="min-height: 44px; border-radius: 14px; border: 0; background: {{ bgCourt }}; color: {{ inkCourt }}; font: inherit; font-size: 14px; font-weight: 600">Pier 6</button>
+<button type="button" onClick="{{ pickCity }}" aria-pressed="{{ onCity }}" style="min-height: 44px; border-radius: 14px; border: 0; background: {{ bgCity }}; color: {{ inkCity }}; font: inherit; font-size: 14px; font-weight: 600">City</button>
+<button type="button" onClick="{{ pickAll }}" aria-pressed="{{ onAll }}" style="min-height: 44px; border-radius: 14px; border: 0; background: {{ bgAll }}; color: {{ inkAll }}; font: inherit; font-size: 14px; font-weight: 600">Everyone</button>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: end">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 6px; border-radius: 22px; background: #111916; border: 1px solid #1C2622">
+<span style="font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: #93A39B">2</span>
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 24px; background: #0E1A2A; border: 2px solid #4DA3FF; color: #B5D7FF; font-size: 14px; font-weight: 700">{{ p2i }}</span>
+<span style="font-size: 12px; font-weight: 600">{{ p2n }}</span>
+<span style="font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: #93A39B">{{ p2p }}</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 18px 6px; border-radius: 22px; background: #10221A; border: 1.5px solid #2BE38A">
+<span style="font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 700; color: #2BE38A">1</span>
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; border-radius: 30px; background: #2BE38A; color: #04140B; font-size: 16px; font-weight: 700">{{ p1i }}</span>
+<span style="font-size: 12px; font-weight: 600">{{ p1n }}</span>
+<span style="font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 700; color: #2BE38A">{{ p1p }}</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 6px; border-radius: 22px; background: #111916; border: 1px solid #1C2622">
+<span style="font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: #93A39B">3</span>
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 24px; background: #0E1A2A; border: 2px solid #4DA3FF; color: #B5D7FF; font-size: 14px; font-weight: 700">{{ p3i }}</span>
+<span style="font-size: 12px; font-weight: 600">{{ p3n }}</span>
+<span style="font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: #93A39B">{{ p3p }}</span>
+</div>
+</div>
+
+<section aria-label="Rankings" style="display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
+<div style="display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; border-radius: 18px; background: {{ r.bg }}; border: 1px solid {{ r.border }}">
+<span style="width: 40px; font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: {{ r.rankInk }}">{{ r.rank }}</span>
+<span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">{{ r.name }}</span><span style="font-size: 11px; color: #93A39B">{{ r.tier }}</span></span>
+<span style="font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 600">{{ r.pts }}</span>
+</div>
+</sc-for>
+</section>
+</div>
+
+<nav aria-label="Main" style="position: absolute; left: 16px; bottom: 18px; width: 358px; height: 68px; box-sizing: border-box; padding: 0 8px; border-radius: 34px; background: #111916; border: 1px solid #1C2622; display: flex; align-items: center; justify-content: space-between">
+<a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3v18"></path></svg>Play</a>
+<a href="Courts.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Courts</a>
+<a href="Scan.dc.html" aria-label="Scan opponent" style="display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; border-radius: 29px; background: #2BE38A; color: #04140B"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"></path></svg></a>
+<a href="Leaderboard.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; background: #10221A; color: #2BE38A; font-size: 11px; font-weight: 700; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"></path></svg>Ranks</a>
+<a href="Me.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"></path></svg>Me</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { scope: 'court' };
+  }
+  renderVals() {
+    const scope = this.state.scope;
+    const row = (rank, name, tier, pts, you) => ({
+      rank: rank, name: name, tier: tier, pts: pts,
+      bg: you ? '#10221A' : '#111916',
+      border: you ? '#2BE38A' : '#1C2622',
+      rankInk: you ? '#2BE38A' : '#93A39B'
+    });
+    const data = {
+      court: {
+        top: [['AS', '@ace_s', '141'], ['LN', '@lin_n', '128'], ['MO', '@mo_buckets', '117']],
+        rows: [row('4', '@dk_23', 'Silver I', '109'), row('5', '@rell', 'Silver II', '104'), row('6', '@kay.k', 'Silver III', '98'), row('7', '@pbrown', 'Silver III', '96'), row('12', '@jaybuckets (you)', 'Silver II', '90', true)]
+      },
+      city: {
+        top: [['HQ', '@hoopsqueen', '312'], ['AS', '@ace_s', '290'], ['BB', '@bigbaz', '274']],
+        rows: [row('4', '@nightrunner', 'Gold I', '261'), row('5', '@lin_n', 'Gold II', '248'), row('6', '@cashout_cj', 'Gold II', '231'), row('7', '@mo_buckets', 'Gold III', '219'), row('48', '@jaybuckets (you)', 'Silver II', '90', true)]
+      },
+      all: {
+        top: [['RX', '@rimrattler', '611'], ['HQ', '@hoopsqueen', '598'], ['ZK', '@zekeyy', '577']],
+        rows: [row('4', '@splash.dom', 'Elite', '560'), row('5', '@ty_glides', 'Elite', '549'), row('6', '@bucketsbae', 'Gold I', '531'), row('7', '@courtking', 'Gold I', '520'), row('1,204', '@jaybuckets (you)', 'Silver II', '90', true)]
+      }
+    };
+    const d = data[scope];
+    const on = '#2BE38A', onInk = '#04140B', off = 'transparent', offInk = '#93A39B';
+    return {
+      p1i: d.top[0][0], p1n: d.top[0][1], p1p: d.top[0][2],
+      p2i: d.top[1][0], p2n: d.top[1][1], p2p: d.top[1][2],
+      p3i: d.top[2][0], p3n: d.top[2][1], p3p: d.top[2][2],
+      rows: d.rows,
+      onCourt: scope === 'court' ? 'true' : 'false', onCity: scope === 'city' ? 'true' : 'false', onAll: scope === 'all' ? 'true' : 'false',
+      bgCourt: scope === 'court' ? on : off, inkCourt: scope === 'court' ? onInk : offInk,
+      bgCity: scope === 'city' ? on : off, inkCity: scope === 'city' ? onInk : offInk,
+      bgAll: scope === 'all' ? on : off, inkAll: scope === 'all' ? onInk : offInk,
+      pickCourt: () => this.setState({ scope: 'court' }),
+      pickCity: () => this.setState({ scope: 'city' }),
+      pickAll: () => this.setState({ scope: 'all' })
+    };
+  }
+}
+</script>
+</body>
+</html>

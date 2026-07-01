@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Me</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2BE38A}a:hover{color:#7FF0B9}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #0A0F0D; font-family: Inter, system-ui, sans-serif; color: #EEF5F1">
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 18px 20px 0">
+
+<div style="display: flex; align-items: center; gap: 16px">
+<span role="img" aria-label="Your avatar" style="display: flex; align-items: center; justify-content: center; width: 84px; height: 84px; box-sizing: border-box; border-radius: 42px; background: {{ avBg }}; color: {{ avInk }}; border: 3px solid {{ avRing }}; font-family: Unbounded, sans-serif; font-size: 26px; font-weight: 700">JB</span>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 20px; font-weight: 600">@jaybuckets</h1>
+<span style="display: flex; align-items: center; gap: 8px"><span style="padding: 4px 10px; border-radius: 12px; background: #0E1A2A; color: #B5D7FF; font-size: 12px; font-weight: 700">Silver II</span><span style="font-size: 12px; color: #93A39B">Home: Pier 6</span></span>
+</div>
+<button type="button" aria-label="Settings" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 22px; border: 1px solid #1C2622; background: #111916; color: #EEF5F1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg></button>
+</div>
+
+<a href="Card.dc.html" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; border-radius: 18px; border: 1.5px solid #2BE38A; background: #10221A; color: #EEF5F1; font-size: 15px; font-weight: 600; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2BE38A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><path d="M14 14h3v3h-3zM17 17h3v3h-3z"></path></svg>Show my player card</a>
+
+<section aria-label="Season stats" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px; border-radius: 18px; background: #111916; border: 1px solid #1C2622"><span style="font-family: Unbounded, sans-serif; font-size: 16px; font-weight: 600">14–9</span><span style="font-size: 11px; color: #93A39B">record</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px; border-radius: 18px; background: #111916; border: 1px solid #1C2622"><span style="font-family: Unbounded, sans-serif; font-size: 16px; font-weight: 600">61%</span><span style="font-size: 11px; color: #93A39B">win rate</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px; border-radius: 18px; background: #2A1E10; border: 1px solid #4A3420"><span style="font-family: Unbounded, sans-serif; font-size: 16px; font-weight: 600; color: #FFC58A">W3</span><span style="font-size: 11px; color: #FFC58A">streak</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 4px; border-radius: 18px; background: #111916; border: 1px solid #1C2622"><span style="font-family: Unbounded, sans-serif; font-size: 16px; font-weight: 600">5</span><span style="font-size: 11px; color: #93A39B">best streak</span></div>
+</section>
+
+<section aria-label="Avatar styles" style="display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 22px; background: #111916; border: 1px solid #1C2622">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-size: 15px; font-weight: 600">Avatar styles</h2><span style="font-size: 12px; color: #93A39B">3 of 5 unlocked</span></div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; text-align: center">
+<button type="button" onClick="{{ pickMint }}" aria-pressed="{{ mintOn }}" aria-label="Mint style" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: transparent; color: #EEF5F1; font: inherit"><span style="width: 46px; height: 46px; box-sizing: border-box; border-radius: 23px; background: #2BE38A; border: 3px solid {{ mintRing }}"></span><span style="font-size: 11px">Mint</span></button>
+<button type="button" onClick="{{ pickOcean }}" aria-pressed="{{ oceanOn }}" aria-label="Ocean style" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: transparent; color: #EEF5F1; font: inherit"><span style="width: 46px; height: 46px; box-sizing: border-box; border-radius: 23px; background: #4DA3FF; border: 3px solid {{ oceanRing }}"></span><span style="font-size: 11px">Ocean</span></button>
+<button type="button" onClick="{{ pickNight }}" aria-pressed="{{ nightOn }}" aria-label="Night style" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: transparent; color: #EEF5F1; font: inherit"><span style="width: 46px; height: 46px; box-sizing: border-box; border-radius: 23px; background: #1C2622; border: 3px solid {{ nightRing }}"></span><span style="font-size: 11px">Night</span></button>
+<button type="button" disabled aria-label="Gold style, locked: reach Gold tier" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: transparent; color: #93A39B; font: inherit"><span style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; box-sizing: border-box; border-radius: 23px; border: 2px dashed #4A5C54; color: #93A39B"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span><span style="font-size: 11px">Gold tier</span></button>
+<button type="button" disabled aria-label="Flame style, locked: win 5 in a row" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: transparent; color: #93A39B; font: inherit"><span style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; box-sizing: border-box; border-radius: 23px; border: 2px dashed #4A5C54; color: #93A39B"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span><span style="font-size: 11px">5 straight</span></button>
+</div>
+</section>
+
+<section aria-label="Recent games" style="display: flex; flex-direction: column; padding: 4px 16px; border-radius: 22px; background: #111916; border: 1px solid #1C2622">
+<div style="display: flex; align-items: center; gap: 12px; min-height: 52px; border-bottom: 1px solid #1C2622"><span style="width: 22px; font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 700; color: #2BE38A">W</span><span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">vs @dre_hoops · 21–17</span><span style="font-size: 11px; color: #93A39B">Pier 6 · today</span></span><span style="font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: #2BE38A">+4</span></div>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 52px; border-bottom: 1px solid #1C2622"><span style="width: 22px; font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 700; color: #2BE38A">W</span><span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">vs @rell · 11–8</span><span style="font-size: 11px; color: #93A39B">Pier 6 · today</span></span><span style="font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: #2BE38A">+3</span></div>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 52px"><span style="width: 22px; font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 700; color: #2BE38A">W</span><span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">vs @kay.k · 21–19</span><span style="font-size: 11px; color: #93A39B">Lincoln Park · yesterday</span></span><span style="font-family: Unbounded, sans-serif; font-size: 13px; font-weight: 600; color: #2BE38A">+3</span></div>
+</section>
+</div>
+
+<nav aria-label="Main" style="position: absolute; left: 16px; bottom: 18px; width: 358px; height: 68px; box-sizing: border-box; padding: 0 8px; border-radius: 34px; background: #111916; border: 1px solid #1C2622; display: flex; align-items: center; justify-content: space-between">
+<a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3v18"></path></svg>Play</a>
+<a href="Courts.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Courts</a>
+<a href="Scan.dc.html" aria-label="Scan opponent" style="display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; border-radius: 29px; background: #2BE38A; color: #04140B"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"></path></svg></a>
+<a href="Leaderboard.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"></path></svg>Ranks</a>
+<a href="Me.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; background: #10221A; color: #2BE38A; font-size: 11px; font-weight: 700; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"></path></svg>Me</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { style: 'mint' };
+  }
+  renderVals() {
+    const s = this.state.style;
+    const looks = {
+      mint: { bg: '#2BE38A', ink: '#04140B', ring: '#10221A' },
+      ocean: { bg: '#4DA3FF', ink: '#04101F', ring: '#0E1A2A' },
+      night: { bg: '#1C2622', ink: '#EEF5F1', ring: '#2BE38A' }
+    };
+    const l = looks[s];
+    const sel = '#EEF5F1', none = 'transparent';
+    return {
+      avBg: l.bg, avInk: l.ink, avRing: l.ring,
+      mintOn: s === 'mint' ? 'true' : 'false', oceanOn: s === 'ocean' ? 'true' : 'false', nightOn: s === 'night' ? 'true' : 'false',
+      mintRing: s === 'mint' ? sel : none, oceanRing: s === 'ocean' ? sel : none, nightRing: s === 'night' ? sel : '#2BE38A',
+      pickMint: () => this.setState({ style: 'mint' }),
+      pickOcean: () => this.setState({ style: 'ocean' }),
+      pickNight: () => this.setState({ style: 'night' })
+    };
+  }
+}
+</script>
+</body>
+</html>

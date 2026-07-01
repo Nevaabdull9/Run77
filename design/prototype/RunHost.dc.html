@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Team run: build teams</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2BE38A}a:hover{color:#7FF0B9}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #0A0F0D; font-family: Inter, system-ui, sans-serif; color: #EEF5F1">
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 16px 20px 0">
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Home.dc.html" aria-label="Back to lobby" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 22px; background: #111916; border: 1px solid #1C2622; color: #EEF5F1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></a>
+<span style="flex: 1; display: flex; flex-direction: column"><h1 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 20px; font-weight: 600">Pier 6 run</h1><span style="font-size: 13px; color: #93A39B">9 scanned in · you're the host</span></span>
+<button type="button" aria-label="Show the run code so players can scan in" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 22px; border: 1px solid #2BE38A; background: #10221A; color: #2BE38A"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><path d="M14 14h3v3h-3zM17 17h3v3h-3z"></path></svg></button>
+</div>
+
+<div role="group" aria-label="Format" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 18px; background: #111916; border: 1px solid #1C2622">
+<button type="button" onClick="{{ pick2 }}" aria-pressed="{{ on2 }}" style="min-height: 44px; border-radius: 14px; border: 0; background: {{ bg2 }}; color: {{ ink2 }}; font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 600">2v2</button>
+<button type="button" onClick="{{ pick3 }}" aria-pressed="{{ on3 }}" style="min-height: 44px; border-radius: 14px; border: 0; background: {{ bg3 }}; color: {{ ink3 }}; font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 600">3v3</button>
+<button type="button" onClick="{{ pick5 }}" aria-pressed="{{ on5 }}" style="min-height: 44px; border-radius: 14px; border: 0; background: {{ bg5 }}; color: {{ ink5 }}; font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 600">5v5</button>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<section aria-label="Team A" style="display: flex; flex-direction: column; gap: 6px; padding: 14px 12px; border-radius: 22px; background: #10221A; border: 1.5px solid #2BE38A">
+<span style="font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 600; color: #A8E9C8; padding: 0 2px 4px">Team A</span>
+<sc-for list="{{ teamA }}" as="p" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 8px; min-height: 40px">
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; flex-shrink: 0; border-radius: 15px; background: {{ p.avatarBg }}; color: {{ p.avatarInk }}; font-size: 11px; font-weight: 700">{{ p.initials }}</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 13px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ p.name }}</span><span style="font-size: 11px; color: #93A39B">{{ p.note }}</span></span>
+</div>
+</sc-for>
+</section>
+<section aria-label="Team B" style="display: flex; flex-direction: column; gap: 6px; padding: 14px 12px; border-radius: 22px; background: #0E1A2A; border: 1.5px solid #4DA3FF">
+<span style="font-family: Unbounded, sans-serif; font-size: 14px; font-weight: 600; color: #B5D7FF; padding: 0 2px 4px">Team B</span>
+<sc-for list="{{ teamB }}" as="p" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 8px; min-height: 40px">
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; flex-shrink: 0; border-radius: 15px; background: {{ p.avatarBg }}; color: {{ p.avatarInk }}; font-size: 11px; font-weight: 700">{{ p.initials }}</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 13px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ p.name }}</span><span style="font-size: 11px; color: #93A39B">{{ p.note }}</span></span>
+</div>
+</sc-for>
+</section>
+</div>
+
+<div style="display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 16px; background: #111916; border: 1px solid #1C2622">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2BE38A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+<span style="font-size: 13px"><b>Ranked game.</b> <span style="color: #93A39B">{{ rankedNote }}</span></span>
+</div>
+
+<section aria-label="Next up" style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 600; color: #93A39B">Next up · tap to swap in</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ bench }}" as="b" hint-placeholder-count="3">
+<span style="padding: 8px 12px; border-radius: 16px; background: #111916; border: 1px solid #2A3631; font-size: 13px; font-weight: 600">{{ b }}</span>
+</sc-for>
+</div>
+</section>
+</div>
+
+<div style="position: absolute; left: 20px; bottom: 24px; width: 350px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; text-align: center; font-size: 12px; color: #93A39B">Winners stay on. Nobody rescans between games.</p>
+<a href="Report.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 60px; border-radius: 20px; background: #2BE38A; color: #04140B; font-family: Unbounded, sans-serif; font-size: 17px; font-weight: 700; text-decoration: none">Start game</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { size: 3 };
+  }
+  renderVals() {
+    const size = this.state.size;
+    const g = (initials, name, note) => ({ initials: initials, name: name, note: note, avatarBg: '#2BE38A', avatarInk: '#04140B' });
+    const b = (initials, name, note) => ({ initials: initials, name: name, note: note, avatarBg: '#4DA3FF', avatarInk: '#04101F' });
+    const guest = { initials: '?', name: 'Guest', note: 'unranked', avatarBg: '#2A3631', avatarInk: '#EEF5F1' };
+    const a5 = [g('JB', '@jaybuckets', 'captain · you'), g('MO', '@mo_buckets', 'Silver I'), g('TJ', '@tj.hoops', 'Bronze I'), g('AS', '@ace_s', 'Gold III'), g('PB', '@pbrown', 'Silver III')];
+    const b5 = [b('DK', '@dk_23', 'captain'), b('RL', '@rell', 'Silver II'), guest, b('KY', '@kay.k', 'Bronze II'), b('LN', '@lin_n', 'Silver I')];
+    const benchAll = ['@kay.k', '@lin_n', '@ace_s', '@pbrown', 'Guest'];
+    let teamA, teamB, bench, note;
+    if (size === 2) {
+      teamA = a5.slice(0, 2); teamB = [b5[0], b5[1]]; bench = ['@tj.hoops', '@kay.k', '@ace_s', '@pbrown', 'Guest'];
+      note = 'Every player has an account.';
+    } else if (size === 5) {
+      teamA = a5; teamB = b5; bench = [];
+      note = 'Team B has 4 of 5 accounts, so it counts.';
+    } else {
+      teamA = a5.slice(0, 3); teamB = b5.slice(0, 3); bench = ['@kay.k', '@ace_s', '@pbrown'];
+      note = 'Team B has 2 of 3 accounts, so it counts.';
+    }
+    const on = '#2BE38A', onInk = '#04140B', off = 'transparent', offInk = '#93A39B';
+    return {
+      teamA: teamA, teamB: teamB, bench: bench.length ? bench : ['Bench is empty'], rankedNote: note,
+      on2: size === 2 ? 'true' : 'false', on3: size === 3 ? 'true' : 'false', on5: size === 5 ? 'true' : 'false',
+      bg2: size === 2 ? on : off, ink2: size === 2 ? onInk : offInk,
+      bg3: size === 3 ? on : off, ink3: size === 3 ? onInk : offInk,
+      bg5: size === 5 ? on : off, ink5: size === 5 ? onInk : offInk,
+      pick2: () => this.setState({ size: 2 }),
+      pick3: () => this.setState({ size: 3 }),
+      pick5: () => this.setState({ size: 5 })
+    };
+  }
+}
+</script>
+</body>
+</html>

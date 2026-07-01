@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Checked in</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#FF7A1A}a:hover{color:#FFA05C}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #0E1014; font-family: Inter, system-ui, sans-serif; color: #F4F4F2">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 56px 20px 0; text-align: center">
+<div role="img" aria-label="Checked in" style="display: flex; align-items: center; justify-content: center; width: 112px; height: 112px; border-radius: 56px; background: rgba(255,122,26,0.14); border: 3px solid #FF7A1A; color: #FF7A1A"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></div>
+<h1 style="margin: 8px 0 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 32px; font-weight: 700">You're in</h1>
+<p style="margin: 0; font-size: 16px; color: #A3A8B3">Pier 6 Blacktop · 8 hooping now</p>
+<span style="margin-top: 4px; padding: 6px 14px; border-radius: 16px; background: #FF7A1A; color: #0E1014; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 16px; font-weight: 700">+15 rep</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 24px 16px 0">
+<section aria-label="Rep progress" style="display: flex; flex-direction: column; gap: 8px; padding: 14px; background: #181B21; border: 1px solid #2A2F38; border-radius: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 15px; font-weight: 600">Starter · Level 7</span><span style="font-size: 13px; color: #A3A8B3">655 / 800</span></div>
+<div style="height: 10px; border-radius: 5px; background: #2A2F38; overflow: hidden"><div style="width: 82%; height: 10px; border-radius: 5px; background: #FF7A1A"></div></div>
+<span style="font-size: 13px; color: #A3A8B3">145 rep to Level 8</span>
+</section>
+
+<section aria-label="Streak" style="display: flex; align-items: center; gap: 12px; padding: 14px; background: #181B21; border: 1px solid #2A2F38; border-radius: 16px">
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; background: rgba(255,122,26,0.15); color: #FF7A1A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-3 7-7 0-3-2-5-3-7-1 2-2 3-3 3 0-3-1-6-4-9 0 4-4 7-4 12 0 5 3 8 7 8z"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 2px; text-align: left"><span style="font-size: 15px; font-weight: 600">3-day court streak</span><span style="font-size: 13px; color: #A3A8B3">Check in tomorrow to keep it going</span></span>
+</section>
+
+<section aria-label="Check-in details" style="display: flex; flex-direction: column; background: #181B21; border: 1px solid #2A2F38; border-radius: 16px">
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding: 0 14px; border-bottom: 1px solid #2A2F38">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #A3A8B3">Your name is visible to</span><span style="font-size: 15px; font-weight: 600">Crew and friends</span></span>
+<a href="Settings.dc.html" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600">Change</a>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding: 0 14px">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #A3A8B3">Check-in ends</span><span style="font-size: 15px; font-weight: 600">10:42 PM</span></span>
+<a href="Map.dc.html" style="display: flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; color: #F4F4F2">Check out</a>
+</div>
+</section>
+</div>
+
+<div style="position: absolute; left: 0; bottom: 0; width: 390px; box-sizing: border-box; padding: 12px 16px 28px; display: flex; flex-direction: column; gap: 8px">
+<a href="Queue.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 56px; border-radius: 16px; background: #FF7A1A; color: #0E1014; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 700; text-decoration: none">Join Got Next</a>
+<a href="Court.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 48px; color: #F4F4F2; font-size: 15px; font-weight: 600; text-decoration: none">Back to court</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

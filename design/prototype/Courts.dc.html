@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Courts</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2BE38A}a:hover{color:#7FF0B9}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #0A0F0D; font-family: Inter, system-ui, sans-serif; color: #EEF5F1">
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 22px 20px 0">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 26px; font-weight: 700">Courts</h1>
+<div role="group" aria-label="View" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; width: 148px; padding: 4px; border-radius: 16px; background: #111916; border: 1px solid #1C2622">
+<button type="button" onClick="{{ showList }}" aria-pressed="{{ listOn }}" style="min-height: 36px; border-radius: 12px; border: 0; background: {{ listBg }}; color: {{ listInk }}; font: inherit; font-size: 13px; font-weight: 600">List</button>
+<button type="button" onClick="{{ showMap }}" aria-pressed="{{ mapOn }}" style="min-height: 36px; border-radius: 12px; border: 0; background: {{ mapBg }}; color: {{ mapInk }}; font: inherit; font-size: 13px; font-weight: 600">Map</button>
+</div>
+</div>
+
+<label style="display: flex; align-items: center; gap: 10px; height: 48px; padding: 0 16px; border-radius: 16px; background: #111916; border: 1px solid #1C2622; color: #93A39B">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Search courts</span>
+<input type="search" placeholder="Search courts or parks" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #EEF5F1; font: inherit; font-size: 15px">
+</label>
+
+<div style="display: flex; gap: 8px">
+<span style="padding: 8px 12px; border-radius: 16px; background: #2BE38A; color: #04140B; font-size: 12px; font-weight: 700">Nearby</span>
+<span style="padding: 8px 12px; border-radius: 16px; background: #111916; border: 1px solid #2A3631; font-size: 12px; font-weight: 600">Busy now</span>
+<span style="padding: 8px 12px; border-radius: 16px; background: #111916; border: 1px solid #2A3631; font-size: 12px; font-weight: 600">Hot streaks</span>
+<span style="padding: 8px 12px; border-radius: 16px; background: #111916; border: 1px solid #2A3631; font-size: 12px; font-weight: 600">Lights</span>
+</div>
+
+<sc-if value="{{ isList }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<section aria-label="Pier 6 Blacktop" style="display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 22px; background: #111916; border: 1px solid #1C2622">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px">
+<span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 16px; font-weight: 600">Pier 6 Blacktop</span><span style="font-size: 12px; color: #93A39B">0.4 mi · Outdoor · Lights till 11 PM</span></span>
+<span style="padding: 5px 10px; border-radius: 12px; background: #10221A; color: #2BE38A; font-size: 12px; font-weight: 700">Busy</span>
+</div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #FFC58A"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-3-2-5-3-7-1 2-2 3-3 3 0-3-1-6-4-9 0 4-4 7-4 12 0 5 3 8 7 8z"></path></svg><span>@ace_s · 6 straight · <b>break it for +2</b></span></div>
+</section>
+<section aria-label="Lincoln Park" style="display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 22px; background: #111916; border: 1px solid #1C2622">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px">
+<span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 16px; font-weight: 600">Lincoln Park</span><span style="font-size: 12px; color: #93A39B">0.6 mi · Outdoor · Usually busy after 5 PM</span></span>
+<span style="padding: 5px 10px; border-radius: 12px; background: #0E1A2A; color: #4DA3FF; font-size: 12px; font-weight: 700">A few</span>
+</div>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #FFC58A"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-3-2-5-3-7-1 2-2 3-3 3 0-3-1-6-4-9 0 4-4 7-4 12 0 5 3 8 7 8z"></path></svg><span>@lin_n · 3 straight · <b>break it for +2</b></span></div>
+</section>
+<section aria-label="Eastside Rec" style="display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 22px; background: #111916; border: 1px solid #1C2622">
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 10px">
+<span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 16px; font-weight: 600">Eastside Rec</span><span style="font-size: 12px; color: #93A39B">0.9 mi · Indoor + outdoor</span></span>
+<span style="padding: 5px 10px; border-radius: 12px; background: #1C2622; color: #93A39B; font-size: 12px; font-weight: 700">Quiet</span>
+</div>
+<div style="font-size: 12px; color: #93A39B">No active streak · start one</div>
+</section>
+<button type="button" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; border-radius: 18px; border: 1px dashed #3E4D46; background: transparent; color: #EEF5F1; font: inherit; font-size: 14px; font-weight: 600"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Add a court you're standing at</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ isMap }}" hint-placeholder-val="{{ false }}">
+<section aria-label="Map coming soon" style="display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px 24px; border-radius: 26px; background: #111916; border: 1px solid #1C2622; text-align: center">
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 32px; background: #0E1A2A; color: #4DA3FF"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"></path><path d="M9 4v14M15 6v14"></path></svg></span>
+<span style="font-family: Unbounded, sans-serif; font-size: 17px; font-weight: 600">The map unlocks soon</span>
+<span style="font-size: 14px; line-height: 20px; color: #93A39B">It turns on once your city has enough games going, so it's never an empty map. Keep playing to get it here faster.</span>
+</section>
+</sc-if>
+</div>
+
+<nav aria-label="Main" style="position: absolute; left: 16px; bottom: 18px; width: 358px; height: 68px; box-sizing: border-box; padding: 0 8px; border-radius: 34px; background: #111916; border: 1px solid #1C2622; display: flex; align-items: center; justify-content: space-between">
+<a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3v18"></path></svg>Play</a>
+<a href="Courts.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; background: #10221A; color: #2BE38A; font-size: 11px; font-weight: 700; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Courts</a>
+<a href="Scan.dc.html" aria-label="Scan opponent" style="display: flex; align-items: center; justify-content: center; width: 58px; height: 58px; border-radius: 29px; background: #2BE38A; color: #04140B"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"></path></svg></a>
+<a href="Leaderboard.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"></path></svg>Ranks</a>
+<a href="Me.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; width: 62px; height: 54px; border-radius: 20px; color: #93A39B; font-size: 11px; font-weight: 600; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"></path></svg>Me</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { view: 'list' };
+  }
+  renderVals() {
+    const list = this.state.view === 'list';
+    return {
+      isList: list, isMap: !list,
+      listOn: list ? 'true' : 'false', mapOn: list ? 'false' : 'true',
+      listBg: list ? '#2BE38A' : 'transparent', listInk: list ? '#04140B' : '#93A39B',
+      mapBg: list ? 'transparent' : '#2BE38A', mapInk: list ? '#93A39B' : '#04140B',
+      showList: () => this.setState({ view: 'list' }),
+      showMap: () => this.setState({ view: 'map' })
+    };
+  }
+}
+</script>
+</body>
+</html>

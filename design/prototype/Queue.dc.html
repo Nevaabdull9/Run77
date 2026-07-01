@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Got Next queue</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#FF7A1A}a:hover{color:#FFA05C}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #0E1014; font-family: Inter, system-ui, sans-serif; color: #F4F4F2">
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 12px 16px 0">
+<a href="Court.dc.html" aria-label="Back to court" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 22px; background: #181B21; color: #F4F4F2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></a>
+
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; font-weight: 700">Got Next</h1>
+<p style="margin: 0; font-size: 14px; color: #A3A8B3">Pier 6 Blacktop · Court 1</p>
+</div>
+
+<section aria-label="On court now" style="display: flex; flex-direction: column; gap: 10px; padding: 16px; background: #181B21; border: 1px solid #2A2F38; border-radius: 16px">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; color: #A3A8B3">On court now</span>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; text-align: center">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 600">Team Mo</span><span style="font-size: 12px; color: #A3A8B3">1 win</span></span>
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 34px; font-weight: 700">14<span style="color: #6B7280"> – </span>11</span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 600">Team Rell</span><span style="font-size: 12px; color: #A3A8B3">challenger</span></span>
+</div>
+<p style="margin: 0; text-align: center; font-size: 13px; color: #A3A8B3">Games to 21 · winners stay on, 2 wins max</p>
+</section>
+
+<section aria-label="Queue" style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #A3A8B3">In line</h2>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 0 14px; background: #181B21; border: 1px solid #2A2F38; border-radius: 14px">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700; color: #A3A8B3; width: 20px">1</span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Team Dre</span><span style="font-size: 13px; color: #A3A8B3">5 of 5 ready</span></span>
+<span style="padding: 4px 10px; border-radius: 10px; background: #2A2F38; font-size: 12px; font-weight: 600">Up next</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 14px; background: rgba(255,122,26,0.10); border: 2px solid #FF7A1A; border-radius: 14px">
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-size: 20px; font-weight: 700; color: #FF7A1A; width: 20px">2</span>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 600">Team Jay</span><span style="font-size: 13px; color: #D9DBE0">3 of 5 · need 2 more</span></span>
+<span style="padding: 4px 10px; border-radius: 10px; background: #FF7A1A; color: #0E1014; font-size: 12px; font-weight: 700">You</span>
+</div>
+<button type="button" style="min-height: 44px; border-radius: 12px; border: 1px solid #FF7A1A; background: transparent; color: #F4F4F2; font: inherit; font-size: 15px; font-weight: 600">Call your crew to fill the team</button>
+</div>
+<button type="button" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; border-radius: 14px; border: 1px dashed #4A5160; background: transparent; color: #D9DBE0; font: inherit; font-size: 15px; font-weight: 600"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Start another team</button>
+</section>
+</div>
+
+<div style="position: absolute; left: 0; bottom: 0; width: 390px; box-sizing: border-box; padding: 12px 16px 28px; display: flex; flex-direction: column; gap: 8px; background: #0E1014; border-top: 1px solid #2A2F38">
+<a href="Recap.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 56px; border-radius: 16px; background: #FF7A1A; color: #0E1014; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 18px; font-weight: 700; text-decoration: none">Game over? Report the result</a>
+<a href="Court.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; color: #F4F4F2; font-size: 15px; font-weight: 600; text-decoration: none">Leave the queue</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
