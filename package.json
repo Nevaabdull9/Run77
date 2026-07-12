@@ -60,5 +60,8 @@
       "/design/",
       "/docs/"
     ]
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
