@@ -8,9 +8,12 @@
     "scheme": "runs",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "com.run77.runs",
+      "supportsTablet": false,
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.run77.runs",
       "adaptiveIcon": {
         "backgroundColor": "#0A0F0D",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
