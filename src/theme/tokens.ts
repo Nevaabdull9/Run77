@@ -30,3 +30,13 @@ export const typeScale = {
 
 /** Smallest touch target, per platform accessibility guidelines. */
 export const minTouchTarget = 44;
+
+/** Font families loaded in the root layout. Unbounded for headings and numbers, Inter for body. */
+export const fonts = {
+  display: 'Unbounded_700Bold',
+  displaySemiBold: 'Unbounded_600SemiBold',
+  body: 'Inter_400Regular',
+  bodyMedium: 'Inter_500Medium',
+  bodySemiBold: 'Inter_600SemiBold',
+  bodyBold: 'Inter_700Bold',
+} as const;

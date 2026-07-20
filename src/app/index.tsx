@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-import { useTheme } from '@/theme';
+import { fonts, useTheme } from '@/theme';
 
 export default function HomeScreen() {
   const { colors } = useTheme();
@@ -20,10 +20,11 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   title: {
+    fontFamily: fonts.display,
     fontSize: 32,
-    fontWeight: '700',
   },
   subtitle: {
+    fontFamily: fonts.body,
     fontSize: 16,
   },
 });
