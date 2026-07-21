@@ -1,13 +1,14 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
-import { fonts, useTheme } from '@/theme';
+import { Text } from '@/components/Text';
+import { useTheme } from '@/theme';
 
 export default function HomeScreen() {
   const { colors } = useTheme();
   return (
     <View style={[styles.container, { backgroundColor: colors.background }]}>
-      <Text style={[styles.title, { color: colors.text }]}>Runs</Text>
-      <Text style={[styles.subtitle, { color: colors.textMuted }]}>Scan. Play. Report. Rank.</Text>
+      <Text variant="title">Runs</Text>
+      <Text color="textMuted">Scan. Play. Report. Rank.</Text>
     </View>
   );
 }
@@ -18,13 +19,5 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 8,
-  },
-  title: {
-    fontFamily: fonts.display,
-    fontSize: 32,
-  },
-  subtitle: {
-    fontFamily: fonts.body,
-    fontSize: 16,
   },
 });
