@@ -1,16 +1,15 @@
 import { Tabs } from 'expo-router';
 
+import { TabBar } from '@/components/TabBar';
 import { useTheme } from '@/theme';
 
 export default function TabLayout() {
   const { colors } = useTheme();
   return (
     <Tabs
+      tabBar={(props) => <TabBar {...props} />}
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: colors.primary,
-        tabBarInactiveTintColor: colors.textMuted,
-        tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
         sceneStyle: { backgroundColor: colors.background },
       }}
     >
