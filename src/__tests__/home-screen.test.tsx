@@ -1,10 +1,11 @@
-import { render, screen } from '@testing-library/react-native';
+import { screen } from '@testing-library/react-native';
 
-import HomeScreen from '../app/(tabs)/index';
+import PlayScreen from '../app/(tabs)/index';
+import { renderWithTheme } from '../test-utils/render';
 
-describe('HomeScreen', () => {
-  it('shows the app name', async () => {
-    await render(<HomeScreen />);
-    expect(screen.getByText('Runs')).toBeTruthy();
+describe('PlayScreen', () => {
+  it('shows the Play 1v1 button', async () => {
+    await renderWithTheme(<PlayScreen />);
+    expect(screen.getByRole('button', { name: 'Play 1v1' })).toBeTruthy();
   });
 });
