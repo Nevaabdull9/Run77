@@ -44,3 +44,7 @@ yarn-error.*
 .DS_Store
 Thumbs.db
 .vscode/
+
+# supabase local state
+supabase/.temp/
+supabase/.branches/

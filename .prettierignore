@@ -5,3 +5,5 @@ design
 docs
 _backup
 package-lock.json
+supabase/.temp
+supabase/config.jsonc

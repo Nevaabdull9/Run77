@@ -1,0 +1,2 @@
+-- Sample data for local development. Loaded by `npm run db:reset`.
+-- Never run against staging or production.
