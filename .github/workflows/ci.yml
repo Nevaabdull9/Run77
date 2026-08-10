@@ -35,3 +35,19 @@ jobs:
 
       - name: Test
         run: npm test -- --ci
+
+  database:
+    name: Database tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # Installs the Supabase CLI version pinned in package-lock.json.
+      - uses: supabase/setup-cli@v3
+
+      - name: Start local database
+        run: supabase db start
+
+      - name: Run database tests
+        run: supabase test db
